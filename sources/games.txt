@@ -1,0 +1,249 @@
+game_name;category;style;run_length;execution;rng;glitch;difficulté
+Super Mario 64;any%;plateforme;0:06:16;haute;basse;Haut;Extreme
+Super Mario 64;120 Star;plateforme;1:36:21;haute;basse;moyen;Extreme
+The Legend of Zelda: Ocarina of Time;any%;aventure;0:06:49;haute;basse;Game breaking;haute
+The Legend of Zelda: Ocarina of Time;100%;aventure;3:38:12;haute;moyenne;Haut;haute
+Super Metroid;any%;plateforme;0:40:46;haute;moyenne;moyen;haute
+Super Metroid;100%;plateforme;1:13:35;haute;moyenne;moyen;haute
+The Legend of Zelda: A Link to the Past;any%;aventure;0:01:24;moyenne;nulle;Game breaking;basse
+The Legend of Zelda: A Link to the Past;Master Sword;aventure;0:19:45;haute;moyenne;bas;moyenne
+Super Mario World;any%;plateforme;0:00:41;haute;nulle;Game breaking;Extreme
+Super Mario World;96 Exit;plateforme;1:21:45;haute;basse;bas;haute
+Celeste;any%;plateforme;0:25:21;haute;nulle;moyen;Extreme
+Celeste;All B-Sides;plateforme;0:19:20;haute;nulle;moyen;Extreme
+Portal;any%;puzzle;0:05:53;haute;nulle;Game breaking;moyenne
+Portal;no SLA;puzzle;0:11:42;haute;nulle;bas;moyenne
+Minecraft;any% Glitchless;sandbox;0:07:44;moyenne;haute;aucun;haute
+Minecraft;All Advancements;sandbox;3:12:05;moyenne;haute;aucun;Extreme
+Hollow Knight;any%;metroidvania;0:31:58;haute;basse;moyen;Extreme
+Hollow Knight;112% AB;metroidvania;3:18:22;haute;moyenne;moyen;Extreme
+Metroid Dread;any%;metroidvania;1:02:44;haute;moyenne;moyen;haute
+Metroid Dread;100%;metroidvania;1:18:15;haute;moyenne;bas;haute
+Donkey Kong Country;any%;plateforme;0:32:04;haute;moyenne;bas;haute
+Donkey Kong Country 2;any%;plateforme;0:33:55;haute;moyenne;moyen;haute
+Spyro the Dragon;any%;plateforme;0:36:12;moyenne;basse;moyen;moyenne
+Spyro the Dragon;120%;plateforme;1:18:44;moyenne;basse;moyen;moyenne
+Banjo-Kazooie;any%;plateforme;0:21:54;haute;moyenne;Haut;haute
+GoldenEye 007;any% (Agent);FPS;0:00:52;moyenne;haute;bas;moyenne
+Resident Evil 2 (2019);any% (Leon);survival;0:51:24;moyenne;moyenne;bas;haute
+Cuphead;any%;action;0:27:12;haute;haute;bas;Extreme
+Dark Souls;any%;action-rpg;0:31:45;moyenne;moyenne;Haut;haute
+Dark Souls III;any%;action-rpg;0:31:08;moyenne;moyenne;Haut;haute
+Bloodborne;any%;action-rpg;0:29:15;moyenne;moyenne;moyen;haute
+Elden Ring;any%;action-rpg;0:11:53;moyenne;moyenne;Game breaking;haute
+Sekiro: Shadows Die Twice;any%;action;0:19:12;haute;basse;Haut;Extreme
+Grand Theft Auto: San Andreas;any%;action;0:12:44;moyenne;moyenne;Game breaking;moyenne
+Grand Theft Auto V;any% (Classic);action;5:58:20;moyenne;haute;bas;moyenne
+Sonic the Hedgehog;any%;plateforme;0:13:02;haute;basse;bas;moyenne
+Sonic Mania;any%;plateforme;0:31:44;haute;basse;bas;moyenne
+Mega Man X;any%;plateforme;0:31:15;haute;basse;bas;haute
+Super Mario Galaxy;any% (Luigi);plateforme;2:14:55;haute;moyenne;bas;haute
+Castlevania: Symphony of the Night;any% (Alucard);metroidvania;0:16:32;moyenne;moyenne;Haut;moyenne
+Doom (1993);any% (UV);FPS;0:19:48;haute;basse;aucun;haute
+Doom Eternal;any%;FPS;0:18:44;haute;basse;Haut;haute
+Hadès;any% (Fresh File);roguelike;0:17:15;haute;haute;bas;haute
+Shovel Knight;any%;plateforme;0:42:15;haute;nulle;bas;moyenne
+Crash Bandicoot;any%;plateforme;1:08:22;haute;basse;bas;haute
+Crash Bandicoot N. Sane Trilogy;any% (Crash 1);plateforme;0:45:12;haute;basse;bas;haute
+Outer Wilds;any%;aventure;0:07:38;moyenne;nulle;Game breaking;moyenne
+Metal Gear Solid;any%;infiltration;0:29:55;moyenne;moyenne;bas;haute
+BioShock;any%;FPS;0:43:12;moyenne;basse;moyen;moyenne
+Undertale;any%;RPG;1:19:40;moyenne;basse;aucun;moyenne
+Cyberpunk 2077;any%;RPG;2:15:30;moyenne;moyenne;Haut;haute
+God of War Ragnarök;any%;action;3:45:12;moyenne;moyenne;bas;haute
+The Last of Us Part I;any%;survival;2:28:45;moyenne;moyenne;aucun;haute
+Horizon Forbidden West;any%;aventure;3:12:10;moyenne;moyenne;bas;moyenne
+Stray;any%;aventure;0:48:20;moyenne;nulle;bas;moyenne
+Neon White;any%;FPS;0:42:15;haute;nulle;bas;Extreme
+Ghostrunner;any%;action;0:24:12;haute;basse;moyen;haute
+It Takes Two;any%;plateforme;1:38:55;moyenne;nulle;bas;moyenne
+Ratchet & Clank: Rift Apart;any%;plateforme;1:12:30;moyenne;basse;moyen;moyenne
+Psychonauts 2;any%;plateforme;1:05:44;moyenne;basse;moyen;moyenne
+Deathloop;any%;FPS;0:22:15;moyenne;moyenne;bas;moyenne
+Tunic;any%;aventure;0:24:50;moyenne;moyenne;Haut;haute
+Dead Cells;any% (0 BSC);roguelike;0:11:45;haute;haute;bas;haute
+Vampire Survivors;any% (Hyper);action;0:15:00;nulle;haute;aucun;nulle
+Sifu;any% (Age 20);action;0:18:45;haute;basse;bas;haute
+Kena: Bridge of Spirits;any%;aventure;0:28:12;haute;moyenne;moyen;haute
+Returnal;any%;roguelike;0:45:20;haute;haute;bas;haute
+Hi-Fi RUSH;any%;action;2:05:44;haute;basse;bas;haute
+Final Fantasy VII Rebirth;any%;RPG;6:45:00;moyenne;moyenne;aucun;haute
+Starfield;any%;RPG;0:48:15;moyenne;moyenne;Game breaking;moyenne
+Baldur's Gate 3;any%;RPG;0:19:20;moyenne;moyenne;Game breaking;haute
+Lies of P;any%;action-rpg;1:25:30;haute;basse;bas;haute
+Armored Core VI;any%;action;1:18:40;haute;moyenne;bas;haute
+Alan Wake 2;any%;survival;2:35:15;moyenne;moyenne;bas;moyenne
+Pizza Tower;any%;plateforme;0:54:20;haute;nulle;bas;haute
+Dredge;any%;aventure;0:38:15;moyenne;haute;aucun;moyenne
+Dave the Diver;any%;aventure;2:55:10;moyenne;haute;aucun;moyenne
+Sea of Stars;any%;RPG;5:12:00;moyenne;basse;aucun;moyenne
+Spelunky 2;any%;roguelike;0:12:45;haute;Extreme;aucun;Extreme
+Cult of the Lamb;any%;roguelike;1:05:30;moyenne;haute;bas;moyenne
+Streets of Rage 4;any% (Mania);beat-em-up;0:32:15;haute;moyenne;aucun;haute
+Teenage Mutant Ninja Turtles: Shredder's Revenge;any%;beat-em-up;0:28:40;moyenne;moyenne;aucun;moyenne
+The Witcher 3: Wild Hunt;any%;RPG;2:10:45;moyenne;moyenne;Haut;moyenne
+The Witcher 3: Wild Hunt;All Main Quests;RPG;3:45:20;moyenne;moyenne;Haut;haute
+Final Fantasy VII;any%;RPG;6:44:12;moyenne;haute;bas;moyenne
+Final Fantasy VII;No Slots;RPG;7:20:15;moyenne;haute;aucun;haute
+Skyrim;any%;RPG;0:22:15;moyenne;basse;Game breaking;basse
+Skyrim;Main Quest;RPG;1:12:40;moyenne;basse;Haut;moyenne
+Persona 5 Royal;any%;RPG;12:15:30;moyenne;haute;aucun;Extreme
+Mass Effect Legendary Edition;any% (ME1);RPG;1:28:44;moyenne;moyenne;bas;moyenne
+Dragon Age: Origins;any%;RPG;0:31:22;moyenne;moyenne;Haut;moyenne
+Kingdom Hearts II Final Mix;any% (Beginner);Action-RPG;2:55:12;haute;moyenne;bas;haute
+Kingdom Hearts II Final Mix;any% (Critical);Action-RPG;3:12:45;haute;moyenne;bas;Extreme
+Fallout: New Vegas;any%;RPG;0:09:20;moyenne;moyenne;Game breaking;basse
+Fallout 4;any%;RPG;0:34:15;moyenne;moyenne;Haut;moyenne
+Monster Hunter World;any%;Action;3:55:10;haute;haute;aucun;haute
+Star Wars Jedi: Survivor;any%;Action;1:45:20;haute;basse;moyen;haute
+Deus Ex;any%;Infiltration;0:38:15;moyenne;moyenne;Haut;moyenne
+Disco Elysium;any%;RPG;0:05:45;nulle;basse;bas;nulle
+NieR: Automata;any% (Ending A);Action-RPG;1:12:45;haute;moyenne;bas;haute
+Octopath Traveler II;any% (Single Story);RPG;0:45:12;moyenne;haute;aucun;moyenne
+Xenoblade Chronicles 3;any%;RPG;4:55:30;moyenne;moyenne;bas;moyenne
+Fire Emblem: Three Houses;any% (Normal);Stratégie;1:08:22;moyenne;haute;aucun;moyenne
+StarCraft II: Wings of Liberty;any% (Normal);RTS;1:52:15;haute;basse;bas;haute
+Warcraft III: Reign of Chaos;any%;RTS;2:12:40;haute;moyenne;bas;haute
+Age of Empires II;William Wallace;RTS;0:15:20;haute;basse;aucun;moyenne
+Civilization VI;any% (Settler);Stratégie;0:04:12;moyenne;haute;aucun;basse
+Mario Kart 64;any% (No Skips);Course;0:40:15;haute;haute;aucun;moyenne
+Mario Kart 64;any% (Skips);Course;0:24:32;haute;haute;Haut;haute
+F-Zero GX;any% (Ruby Cup);Course;0:08:45;Extreme;basse;bas;Extreme
+Burnout 3: Takedown;any%;Course;1:45:20;haute;moyenne;aucun;haute
+Need for Speed: Most Wanted;any%;Course;3:25:12;moyenne;moyenne;bas;moyenne
+Gran Turismo 7;any% (Menu Book 39);Course;12:45:00;moyenne;basse;aucun;moyenne
+Trackmania (2020);Summer 2024 (All Gold);Course;0:22:15;Extreme;nulle;aucun;Extreme
+Tony Hawk's Pro Skater 1+2;any% (THPS1);Sport;0:07:45;haute;nulle;bas;moyenne
+SSX Tricky;any% (All Tracks);Sport;0:42:15;haute;moyenne;bas;moyenne
+Wii Sports;All Sports;Sport;0:09:45;moyenne;moyenne;aucun;moyenne
+Punch-Out!! (NES);any%;Sport;0:14:45;haute;haute;aucun;Extreme
+Mike Tyson's Punch-Out!!;Blindfolded;Sport;0:20:12;Extreme;haute;aucun;Extreme
+Wii Fit Plus;any%;Sport;0:12:44;haute;moyenne;aucun;moyenne
+Rocket League;any% (All Tutorials);Sport;0:04:12;haute;nulle;aucun;moyenne
+Tetris (NES);100 Lines;Puzzle;0:03:12;Extreme;haute;aucun;Extreme
+Pac-Man;Perfect Game;Arcade;3:33:12;moyenne;nulle;aucun;haute
+Donkey Kong (Arcade);any%;Arcade;0:32:15;haute;haute;aucun;haute
+Metal Slug;any%;Run and Gun;0:18:45;haute;moyenne;aucun;haute
+Contra;any%;Run and Gun;0:10:12;haute;basse;aucun;haute
+Street Fighter II;any% (Ryu);Combat;0:06:45;haute;moyenne;aucun;moyenne
+Tekken 7;any%;Combat;0:14:20;haute;moyenne;aucun;moyenne
+Super Smash Bros. Melee;All Events;Combat;0:32:15;Extreme;moyenne;bas;Extreme
+Mario Kart 64;any% (No Skips);Course;0:40:15;haute;haute;aucun;moyenne
+Mario Kart 64;any% (Skips);Course;0:24:32;haute;haute;Haut;haute
+F-Zero GX;any% (Ruby Cup);Course;0:08:45;Extreme;basse;bas;Extreme
+Burnout 3: Takedown;any%;Course;1:45:20;haute;moyenne;aucun;haute
+Need for Speed: Most Wanted;any%;Course;3:25:12;moyenne;moyenne;bas;moyenne
+Gran Turismo 7;any% (Menu Book 39);Course;12:45:00;moyenne;basse;aucun;moyenne
+Trackmania (2020);Summer 2024 (All Gold);Course;0:22:15;Extreme;nulle;aucun;Extreme
+Tony Hawk's Pro Skater 1+2;any% (THPS1);Sport;0:07:45;haute;nulle;bas;moyenne
+SSX Tricky;any% (All Tracks);Sport;0:42:15;haute;moyenne;bas;moyenne
+Wii Sports;All Sports;Sport;0:09:45;moyenne;moyenne;aucun;moyenne
+Punch-Out!! (NES);any%;Sport;0:14:45;haute;haute;aucun;Extreme
+Mike Tyson's Punch-Out!!;Blindfolded;Sport;0:20:12;Extreme;haute;aucun;Extreme
+Wii Fit Plus;any%;Sport;0:12:44;haute;moyenne;aucun;moyenne
+Rocket League;any% (All Tutorials);Sport;0:04:12;haute;nulle;aucun;moyenne
+Tetris (NES);100 Lines;Puzzle;0:03:12;Extreme;haute;aucun;Extreme
+Pac-Man;Perfect Game;Arcade;3:33:12;moyenne;nulle;aucun;haute
+Donkey Kong (Arcade);any%;Arcade;0:32:15;haute;haute;aucun;haute
+Metal Slug;any%;Run and Gun;0:18:45;haute;moyenne;aucun;haute
+Contra;any%;Run and Gun;0:10:12;haute;basse;aucun;haute
+Street Fighter II;any% (Ryu);Combat;0:06:45;haute;moyenne;aucun;moyenne
+Tekken 7;any%;Combat;0:14:20;haute;moyenne;aucun;moyenne
+Super Smash Bros. Melee;All Events;Combat;0:32:15;Extreme;moyenne;bas;Extreme
+Resident Evil Village;any%;Horreur;1:22:45;moyenne;moyenne;bas;moyenne
+Resident Evil Village;Knife Only;Horreur;1:45:10;haute;moyenne;bas;haute
+Silent Hill 2 (2024);any%;Horreur;1:12:30;moyenne;moyenne;bas;moyenne
+Amnesia: The Dark Descent;any%;Horreur;0:14:20;moyenne;basse;Haut;moyenne
+Outlast;any%;Horreur;0:08:45;moyenne;basse;Game breaking;basse
+Dead Space (2023);any%;Horreur;1:52:12;moyenne;moyenne;bas;moyenne
+Phasmophobia;any% (Amateur 10);Horreur;0:04:15;moyenne;Extreme;aucun;moyenne
+Half-Life;any%;FPS;0:26:15;haute;basse;Haut;haute
+Half-Life 2;any%;FPS;0:40:12;haute;basse;Haut;haute
+BioShock Infinite;any%;FPS;1:28:45;moyenne;moyenne;moyen;moyenne
+Borderlands 2;any%;FPS;2:45:10;haute;haute;moyen;haute
+Left 4 Dead 2;All Campaigns;FPS;1:52:30;haute;Extreme;bas;haute
+Titanfall 2;any%;FPS;1:12:44;Extreme;basse;moyen;haute
+Quake;any% (Easy);FPS;0:11:20;haute;basse;bas;moyenne
+Wolfenstein: The New Order;any%;FPS;1:25:30;moyenne;moyenne;bas;moyenne
+Garry's Mod;any%;Sandbox;0:02:15;moyenne;nulle;Game breaking;basse
+The Sims 4;any% (Get Married);Simulation;0:00:45;moyenne;haute;aucun;basse
+Papers, Please;any% (Ending 1);Simulation;0:05:12;moyenne;basse;aucun;moyenne
+Untitled Goose Game;any%;Aventure;0:07:45;moyenne;moyenne;bas;moyenne
+Stardew Valley;any% (Mines);Simulation;0:15:40;moyenne;Extreme;aucun;moyenne
+Stardew Valley;Restoration;Simulation;2:45:12;moyenne;Extreme;aucun;haute
+Goat Simulator;any%;Humour;0:04:12;moyenne;moyenne;Haut;basse
+Getting Over It;any%;Précision;0:01:12;Extreme;nulle;aucun;Extreme
+I Am Bread;any%;Précision;0:06:15;haute;nulle;aucun;haute
+Lego Star Wars: TCS;any%;Aventure;3:12:45;moyenne;moyenne;bas;moyenne
+Katana ZERO;any%;Action;0:17:40;haute;basse;bas;haute
+Slay the Spire;any% (Ironclad);Roguelike;0:04:15;moyenne;Extreme;aucun;moyenne
+Balatro;any% (White Stake);Roguelike;0:05:45;moyenne;Extreme;aucun;moyenne
+Ori and the Blind Forest;any%;plateforme;0:45:12;haute;moyenne;bas;haute
+Ori and the Will of the Wisps;any%;plateforme;1:02:30;haute;moyenne;bas;haute
+Rayman Legends;any%;plateforme;0:36:45;moyenne;basse;aucun;moyenne
+Little Nightmares;any%;aventure;0:10:15;haute;basse;moyen;haute
+Inside;any%;aventure;0:03:55;haute;basse;aucun;moyenne
+Limbo;any%;aventure;0:04:20;moyenne;basse;aucun;moyenne
+Guacamelee!;any%;plateforme;0:32:10;haute;moyenne;bas;haute
+Yooka-Laylee;any%;plateforme;0:41:30;moyenne;basse;moyen;moyenne
+A Way Out;any%;aventure;0:01:55;moyenne;moyenne;aucun;moyenne
+Braid;any%;puzzle;0:03:12;haute;basse;aucun;moyenne
+Monster Hunter Rise;any%;action-RPG;0:52:15;haute;haute;moyen;haute
+Dragon Quest XI;any%;RPG;2:15:30;moyenne;haute;aucun;haute
+Diablo III;any%;action-RPG;0:45:12;haute;haute;moyen;haute
+Torchlight II;any%;RPG;1:10:45;moyenne;haute;moyen;moyenne
+Kingdoms of Amalur: Reckoning;any%;RPG;1:28:30;moyenne;haute;bas;haute
+Nioh;any%;action-RPG;0:42:10;haute;haute;moyen;haute
+Nioh 2;any%;action-RPG;0:55:20;haute;haute;moyen;haute
+Dead Rising 4;any%;action;1:12:15;moyenne;haute;bas;moyenne
+Watch Dogs: Legion;any%;action;2:05:10;haute;moyenne;bas;haute
+Hollow Knight: Silksong;any%;metroidvania;0:38:45;haute;moyenne;moyen;haute
+Baba Is You;any%;puzzle;0:02:45;haute;basse;aucun;moyenne
+Tetris Effect;any%;puzzle;0:03:15;Extreme;haute;aucun;Extreme
+The Witness;any%;puzzle;0:12:30;moyenne;basse;aucun;moyenne
+Human: Fall Flat;any%;puzzle;0:10:15;haute;basse;aucun;moyenne
+Factorio;any%;stratégie;1:35:20;haute;haute;aucun;haute
+Into the Breach;any%;stratégie;0:08:45;haute;basse;aucun;moyenne
+Northgard;any%;stratégie;0:45:20;moyenne;haute;aucun;moyenne
+Frostpunk;any%;stratégie;1:22:15;haute;haute;bas;haute
+Cities: Skylines;any%;stratégie;1:05:12;moyenne;basse;aucun;moyenne
+Planet Zoo;any%;stratégie;0:55:30;moyenne;haute;aucun;moyenne
+Forza Horizon 5;any%;course;1:12:45;haute;haute;aucun;haute
+Trackmania Nations Forever;any%;course;0:08:45;Extreme;basse;aucun;Extreme
+Wipeout Omega Collection;any%;course;0:14:12;haute;basse;bas;haute
+Burnout Paradise Remastered;any%;course;0:25:10;haute;moyenne;aucun;moyenne
+F1 23;any%;course;1:28:30;haute;moyenne;bas;haute
+Gran Turismo 6;any%;course;2:12:45;moyenne;haute;aucun;haute
+Crash Team Racing Nitro-Fueled;any%;course;0:45:20;haute;basse;aucun;moyenne
+SSX (2012);any%;sport;0:30:15;haute;basse;aucun;moyenne
+Wave Race 64;any%;course;0:08:35;moyenne;basse;aucun;moyenne
+Mario Kart 8 Deluxe;any%;course;0:35:12;haute;haute;aucun;haute
+The Outer Worlds;any%;RPG;1:28:10;moyenne;haute;aucun;haute
+Divinity: Original Sin 2;any%;RPG;2:42:30;haute;haute;aucun;haute
+Pillars of Eternity II: Deadfire;any%;RPG;3:15:45;moyenne;haute;aucun;haute
+Dragon Age II;any%;RPG;1:12:15;moyenne;haute;bas;moyenne
+Tyranny;any%;RPG;1:05:20;moyenne;haute;aucun;moyenne
+Baldur's Gate: Dark Alliance;any%;RPG;0:52:12;haute;basse;aucun;moyenne
+Chrono Trigger;any%;RPG;2:15:30;moyenne;haute;aucun;haute
+Secret of Mana;any%;RPG;1:40:45;moyenne;basse;aucun;moyenne
+Xenogears;any%;RPG;2:25:10;haute;basse;aucun;haute
+Persona 5 Royal;any%;RPG;12:15:30;moyenne;haute;aucun;Extreme
+Horizon Zero Dawn;any%;aventure;0:45:15;moyenne;moyenne;aucun;haute
+Marvel’s Spider‑Man;any%;action‑aventure;0:29:30;moyenne;moyenne;aucun;haute
+The Elder Scrolls IV: Oblivion;any%;RPG;0:25:45;moyenne;basse;Game breaking;moyenne
+Pikmin 2;any%;stratégie;0:18:20;moyenne;basse;bas;haute
+Banjo‑Tooie;any%;plateforme;0:38:50;haute;moyenne;aucun;haute
+Paper Mario: The Thousand‑Year Door;any%;RPG;1:12:10;moyenne;haute;aucun;haute
+Super Paper Mario;any%;plateforme;1:05:30;moyenne;basse;aucun;haute
+Bravely Default;any%;RPG;0:50:20;moyenne;haute;aucun;haute
+Fire Emblem: Path of Radiance;any%;stratégie;0:32:12;moyenne;basse;aucun;haute
+Advance Wars 2: Black Hole Rising;any%;stratégie;0:15:45;haute;basse;aucun;haute
+Castlevania III: Dracula’s Curse;any%;plateforme;0:11:22;haute;basse;aucun;moyenne
+Streets of Rage 2;any%;beat‑em‑up;0:20:12;haute;basse;aucun;haute
+Punch‑Out!! Featuring Mr. Dream;any%;sport;0:17:30;haute;moyenne;aucun;haute
+Elite Beat Agents;any%;rythme;0:08:10;haute;nulle;aucun;moyenne
+Beat Saber;any% (Solo Standard);rythme;0:04:55;haute;haute;aucun;haute
+Dance Dance Revolution Extreme;any%;rythme;0:10:20;haute;basse;aucun;haute
+Super Luigi Bros.;any%;plateforme;0:21:45;haute;basse;aucun;haute
+Mega Man 2;any%;plateforme;0:12:45;haute;basse;aucun;haute
+Contra III: The Alien Wars;any%;run and gun;0:14:25;haute;basse;aucun;haute
