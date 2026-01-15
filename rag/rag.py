@@ -1,7 +1,7 @@
 from data.chroma_client import collection
 from models.embeddings import embedding_fn
 from models.reranker import rerank_with_jina
-from models.reformul import reformat_answer
+from llm.reformul_llm import call_llm_reformul
 from llm.llama import call_llm_llama, SYSTEM_PROMPT
 from config import langfuse
 
@@ -76,8 +76,11 @@ Réponds en français.
             reformat_span = None
 
         print(f"[DEBUG] Début reformulation")
-        reformatted_answer = reformat_answer(
-            user_question, raw_answer, parent_span=reformat_span
+        # Post-processing simple (pas de LLM)
+        reformatted_answer = call_llm_reformul(
+            system_prompt="",  # Non utilisé
+            user_prompt=f"Réponse originale:\n{raw_answer}",
+            parent_span=reformat_span
         )
         print(f"[DEBUG] Reformulation terminée, longueur: {len(reformatted_answer)}")
 
